@@ -11,8 +11,21 @@ import projectImage5 from '../assets/bookclub-api-800.webp'
 import projectImage5Small from '../assets/bookclub-api-400.webp'
 import projectImage6 from '../assets/implementation-design-800.webp'
 import projectImage6Small from '../assets/implementation-design-400.webp'
+import studyTrackImage from '../assets/study-track-800.jpg'
+import studyTrackImageSmall from '../assets/study-track-400.jpg'
 
 export const projects: Project[] = [
+  {
+    id: 'study-track',
+    title: 'StudyTrack',
+    description: 'An individual school project built with React and TypeScript for tracking courses and their status. Uses an external API to view, add, edit and delete courses, with a responsive interface and status filtering.',
+    image: studyTrackImage,
+    imageSmall: studyTrackImageSmall,
+    tags: ['React', 'TypeScript', 'UX / UI', 'API', 'HTML', 'CSS'],
+    isConcept: false,
+    repoUrl: 'https://github.com/mariabhai/Study-Track',
+    liveUrl: 'https://study-track-wheat.vercel.app',
+  },
   {
     id: 'escape-room',
     title: 'Escape Room',
